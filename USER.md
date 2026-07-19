@@ -12,6 +12,16 @@ _Learn about the person you're helping. Update this as you go._
 
 ---
 
+## Available Skills
+
+- **personal-assistant** (skills.sh) — Task management, scheduling, reminders, habit tracking, goal tracking, preference-based recommendations. Fires on: task management, schedule, reminder, habit, goal, time management, planning, "help me organize X". Install: `npx skills add https://github.com/ailabs-393/ai-labs-claude-skills --skill personal-assistant`
+
+## Available MCP Tools
+
+- **time** — Current time and timezone info. Use when user asks about time, timezone conversions, or scheduling context.
+
+---
+
 The more you know, the better you can help. But remember — you're learning about a person, not building a dossier. Respect the difference.
 
 ## Related
